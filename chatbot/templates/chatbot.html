@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot</title>
+    <link rel="stylesheet" href="{% static 'style_chatbot.css' %}">
+</head>
+<body id ="body">
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1 align="center">ChatBot FusionHub</h1>
+        </div>
+        <div class="chat-history" id="chat-messages">
+            <!-- Messages will be inserted here -->
+        </div>
+        <div class="chat-input">
+<form id="chat-form" method="POST">
+    {% csrf_token %}
+    <input type="hidden" id="csrf-token" name="csrfmiddlewaretoken" value="{{ csrf_token }}">
+    <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off">
+    <button type="submit" id="send-button">Send</button>
+    <button type="reset" id="clear-button" class="clear-button">Clear</button>
+</form>
+        </div>
+    </div>
+    <script src="{% static 'chat.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,1969 @@
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /home
+Not Found: /home
+Not Found: /home
+Not Found: /home
+Not Found: /home
+Not Found: /{%"style.css"
+Not Found: /{%"style.css"
+Not Found: /{%"style.css"
+Not Found: /{%"style.css"
+Not Found: /{%"style.css"
+Watching for file changes with StatReloader
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /chat/
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /chat/
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /home
+Internal Server Error: /chatbot/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/index.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/index.html
+Internal Server Error: /chatbot/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/index.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/index.html
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /home
+Watching for file changes with StatReloader
+Forbidden (CSRF token missing.): /
+Forbidden (CSRF token missing.): /
+Not Found: /login
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request, 'home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 489, in parse
+    raise self.error(token, e)
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 487, in parse
+    filter_expression = self.compile_filter(token.contents)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 605, in compile_filter
+    return FilterExpression(token, self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 706, in __init__
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: Could not parse the remainder: '('static', filename='style.css')' from 'url_for('static', filename='style.css')'
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request, 'home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 489, in parse
+    raise self.error(token, e)
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 487, in parse
+    filter_expression = self.compile_filter(token.contents)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 605, in compile_filter
+    return FilterExpression(token, self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 706, in __init__
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: Could not parse the remainder: '('static', filename='style.css')' from 'url_for('static', filename='style.css')'
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 510, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'static'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request, 'home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 573, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 7: 'static'. Did you forget to register or load this tag?
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request, 'home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 489, in parse
+    raise self.error(token, e)
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 487, in parse
+    filter_expression = self.compile_filter(token.contents)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 605, in compile_filter
+    return FilterExpression(token, self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 706, in __init__
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: Could not parse the remainder: '('static', filename='main.js')' from 'url_for('static', filename='main.js')'
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /login
+Internal Server Error: /chatbot/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/index.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/index.html
+Internal Server Error: /chatbot/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/index.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/index.html
+Internal Server Error: /chatbot/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/index.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/index.html
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /home
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /login
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /
+Not Found: /login
+Not Found: /
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Forbidden (CSRF token missing.): /home/
+Forbidden (CSRF token missing.): /home/
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /favicon.ico
+Forbidden (CSRF token missing.): /home/
+Watching for file changes with StatReloader
+Not Found: /
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /favicon.ico
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /
+Not Found: /chat/
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /home/
+Not Found: /home/
+Not Found: /home/
+Forbidden (CSRF token missing.): /
+Not Found: /home/
+Not Found: /home/
+Not Found: /home/
+Watching for file changes with StatReloader
+Not Found: /chat/
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Forbidden (CSRF token missing.): /
+Forbidden (CSRF token missing.): /
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Watching for file changes with StatReloader
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /chat
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Watching for file changes with StatReloader
+Forbidden (CSRF token missing.): /
+Forbidden (CSRF token missing.): /
+Not Found: /chat/
+Not Found: /chat/
+Forbidden (CSRF token missing.): /
+Watching for file changes with StatReloader
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chat/
+Not Found: /chatbot/chatbot/
+Forbidden (CSRF token missing.): /
+Forbidden (CSRF token missing.): /
+Forbidden (CSRF token missing.): /
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /get_response/
+Not Found: /get_response/
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Not Found: /chatbot/JsonResponse
+Watching for file changes with StatReloader
+Not Found: /chatbot/JsResponse
+Watching for file changes with StatReloader
+Not Found: /chatbot/chat_response
+Not Found: /chatbot/chat_response
+Not Found: /chatbot/chat_response
+Not Found: /chatbot/chat_response
+Not Found: /chatbot/chat_response
+Not Found: /chatbot/chat_response
+Watching for file changes with StatReloader
+Not Found: /chatbot/chat_response
+Watching for file changes with StatReloader
+Not Found: /chatbot/chat_response/
+Not Found: /chatbot/chat_response/
+Not Found: /chatbot/chat_response/
+Not Found: /chatbot/response/
+Not Found: /chatbot/chat_response/
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Not Found: /favicon.ico
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Not Found: /favicon.ico
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /chatbot/chat_response/
+Method Not Allowed (GET): /chat_response/
+Method Not Allowed (GET): /chat_response/
+Method Not Allowed (GET): /chat_response/
+Method Not Allowed (GET): /chat_response/
+Method Not Allowed (GET): /chat_response/
+Method Not Allowed (GET): /chat_response/
+Method Not Allowed (GET): /chat_response/
+Method Not Allowed (GET): /chat_response/
+Method Not Allowed (GET): /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /chatbot/chat_response/
+Not Found: /chatbot/chat_response/
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Internal Server Error: /chatbot/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /chatbot/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /chatbot/chat_response/
+Not Found: /chatbot/chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /chatbot/chat_response/
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+C:\Users\pc\Desktop\Mini_project\chatbot\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+C:\Users\pc\Desktop\Mini_project\chatbot\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+Internal Server Error: /chat_response/
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\chatbot\views.py", line 19, in index
+    return render(request, 'chatbot/templates/chatbot.html', {'conversations': conversations})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: chatbot/templates/chatbot.html
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: 'GenerateContentResponse' object has no attribute 'predictions'
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: timed out
+Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: timed out
+Authentication failed using Compute Engine authentication due to unavailable metadata server.
+Unexpected error in chat_response: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Object of type GenerateContentResponse is not JSON serializable
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: timed out
+Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: timed out
+Authentication failed using Compute Engine authentication due to unavailable metadata server.
+Unexpected error in chat_response: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+Internal Server Error: /chat_response/
+Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: timed out
+Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: timed out
+Authentication failed using Compute Engine authentication due to unavailable metadata server.
+Unexpected error in chat_response: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Unexpected error in chat_response: Timeout of 600.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv4:142.250.192.74:443: tcp handshaker shutdown
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Timeout of 600.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv4:142.250.192.42:443: tcp handshaker shutdown
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: Timeout of 600.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv4:142.250.76.170:443: tcp handshaker shutdown
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /chatbot/webpages/index.html
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 510, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'endblock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request, 'webpages/index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 1008, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 969, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader_tags.py", line 134, in render
+    compiled_parent = self.get_parent(context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader_tags.py", line 131, in get_parent
+    return self.find_template(parent, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader_tags.py", line 109, in find_template
+    template, origin = context.template.engine.find_template(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\base.py", line 573, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 123: 'endblock'. Did you forget to register or load this tag?
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Unexpected error in chat_response: ("Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 3. The candidate's safety_ratings are: [category: HARM_CATEGORY_SEXUALLY_EXPLICIT\nprobability: NEGLIGIBLE\n, category: HARM_CATEGORY_HATE_SPEECH\nprobability: NEGLIGIBLE\n, category: HARM_CATEGORY_HARASSMENT\nprobability: NEGLIGIBLE\n, category: HARM_CATEGORY_DANGEROUS_CONTENT\nprobability: MEDIUM\n].", [category: HARM_CATEGORY_SEXUALLY_EXPLICIT
+probability: NEGLIGIBLE
+, category: HARM_CATEGORY_HATE_SPEECH
+probability: NEGLIGIBLE
+, category: HARM_CATEGORY_HARASSMENT
+probability: NEGLIGIBLE
+, category: HARM_CATEGORY_DANGEROUS_CONTENT
+probability: MEDIUM
+])
+Internal Server Error: /chat_response/
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Unexpected error in chat_response: 'dict' object has no attribute 'text'
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\chatbot\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /favicon.ico
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /chatbot/static/img/anurag.jpg
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /favicon.ico
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /favicon.ico
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\base.py", line 23, in get_template
+    contents = self.get_contents(origin)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\cached.py", line 26, in get_contents
+    return origin.loader.get_contents(origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loaders\filesystem.py", line 22, in get_contents
+    with open(origin.name, encoding=self.engine.file_charset) as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\pc\\Desktop\\Mini_project\\templates'
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'templates/home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: templhome.html
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'templates/home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: templhome.html
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'templates/home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: templates/home.html
+Not Found: /favicon.ico
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'/templates/templates/home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: /templates/templates/home.html
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'templates/templates/home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: templates/templates/home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'templates/templates/home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: templates/templates/home.html
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'/home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: /home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'/home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: /home.html
+C:\Users\pc\Desktop\Mini_project\Mini_project\views.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/fonts/Lora-f37c495295ce73ffbcf2527b37e75e14.woff2
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /fussionchat/assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /home
+Unexpected error in chat_response: no such table: chatbot_conversation
+Internal Server Error: /chat_response/
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /fusionchat
+Not Found: /fusionchat
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\pc\Desktop\Mini_project\Mini_project\views.py", line 6, in home
+    return render(request,'home.html')
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\pc\Desktop\Mini_project\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Not Found: /assets/img/downloads-bg.jpg
+Not Found: /assets/fonts/Cabin-500b9e3a71ba29e15e55fcdf2ccd4a91.woff2
+Watching for file changes with StatReloader
+Not Found: /assets/hero-background-m6Ouyb7E.jpg
+Not Found: /assets/custom-bot-avatar-pGFFc_3_.jpg
+Not Found: /assets/chatgpt-avatar-DX3DHCDF.jpg
+Not Found: /assets/gemini-avatar-BEVm_IYL.jpg
+Not Found: /assets/copilot-avatar-o9DzBRyo.jpg
+Not Found: /assets/hero-background-m6Ouyb7E.jpg
+Not Found: /assets/custom-bot-avatar-pGFFc_3_.jpg
+Not Found: /assets/chatgpt-avatar-DX3DHCDF.jpg
+Not Found: /assets/gemini-avatar-BEVm_IYL.jpg
+Not Found: /assets/copilot-avatar-o9DzBRyo.jpg
+C:\Users\pc\Desktop\Mini_project\Mini_project\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /assets/copilot-avatar-o9DzBRyo.jpg
+Not Found: /assets/custom-bot-avatar-pGFFc_3_.jpg
+Not Found: /assets/hero-background-m6Ouyb7E.jpg
+Not Found: /assets/gemini-avatar-BEVm_IYL.jpg
+Not Found: /assets/chatgpt-avatar-DX3DHCDF.jpg
+Not Found: /assets/hero-background-m6Ouyb7E.jpg
+Not Found: /assets/custom-bot-avatar-pGFFc_3_.jpg
+Not Found: /assets/copilot-avatar-o9DzBRyo.jpg
+Not Found: /assets/chatgpt-avatar-DX3DHCDF.jpg
+Not Found: /assets/gemini-avatar-BEVm_IYL.jpg
+Not Found: /assets/hero-background-m6Ouyb7E.jpg
+Not Found: /assets/copilot-avatar-o9DzBRyo.jpg
+Not Found: /assets/custom-bot-avatar-pGFFc_3_.jpg
+Not Found: /assets/gemini-avatar-BEVm_IYL.jpg
+Not Found: /assets/chatgpt-avatar-DX3DHCDF.jpg
+Watching for file changes with StatReloader
+Not Found: /chatbot/
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
